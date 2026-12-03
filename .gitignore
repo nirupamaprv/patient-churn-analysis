@@ -1,0 +1,7 @@
+# Dataset — download from Kaggle (see README)
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
